@@ -3,6 +3,7 @@
 ## Non publié
 
 ### Dépendances
+- Dependabot ignore les montées majeures de PostgreSQL (la 19 ne démarre pas avec le montage actuel et demande une migration des données) ; le correctif reste proposé pour la 16
 - Correctifs de sécurité : Symfony 8.1.12 (framework-bundle, http-kernel, routing, mailer, serializer, sécurité, expression-language, doctrine-bridge), Twig 3.31.1 et otphp 11.5.1, qui faisaient échouer `composer audit` en CI
 
 ### Vérification de restauration
