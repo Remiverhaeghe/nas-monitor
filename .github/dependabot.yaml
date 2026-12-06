@@ -25,6 +25,11 @@ updates:
       prefix: "chore"
     cooldown:
       default-days: 7
+    ignore:
+      # Une montée majeure de PostgreSQL demande de migrer les données (dump et restauration) et,
+      # depuis la 18, un autre dossier de données dans l'image : à faire à la main, pas par bump
+      - dependency-name: postgres
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: composer
     directory: /
