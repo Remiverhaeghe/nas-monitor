@@ -90,7 +90,7 @@ jobs:
       - name: PHPStan
         run: |
           docker compose exec -T php bin/console cache:warmup --env=dev
-          docker compose exec -T php vendor/bin/phpstan analyse --no-progress
+          docker compose exec -T php vendor/bin/phpstan analyse --no-progress --memory-limit=1G
       - name: Restore check script
         run: |
           docker compose cp docker/db-backup/check-restore database:/tmp/check-restore

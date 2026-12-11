@@ -68,7 +68,7 @@ docker compose exec -e XDEBUG_MODE=coverage php vendor/bin/infection --threads=1
 Infection modifie le code métier (`src/Entity`, `src/Service`, `src/Check`, `src/Chart`, `src/Report`, `src/Security`) et vérifie que les tests détectent chaque modification ; la CI exige 85 %.
 
 ```bash
-docker compose exec php vendor/bin/phpstan analyse
+docker compose exec php vendor/bin/phpstan analyse --memory-limit=1G
 docker compose exec php vendor/bin/php-cs-fixer fix --dry-run --diff
 ```
 
