@@ -19,7 +19,7 @@
         "scheb/2fa-totp": "^8.7",
         "symfony/asset": "8.1.*",
         "symfony/asset-mapper": "8.1.*",
-        "symfony/clock": "8.1.*",
+        "symfony/clock": "8.2.*",
         "symfony/console": "8.1.*",
         "symfony/doctrine-messenger": "8.1.*",
         "symfony/dotenv": "8.1.*",
