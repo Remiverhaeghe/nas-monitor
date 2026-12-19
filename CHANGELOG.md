@@ -3,6 +3,7 @@
 ## Non publié
 
 ### Dépendances
+- Image FrankenPHP : empreinte du Dockerfile mise à jour pour PHP 8.5.14, que le contrôle « PHP à la dernière version corrective » de la CI réclamait
 - colinodell/json5 3.1.1 (utilisé par Infection) : corrige l'avis GHSA-3xg7-cw94-2qmp, qui faisait échouer `composer audit` en CI
 - PHPStan se lance avec `--memory-limit=1G` (CI et README) : avec phpstan-symfony 2.1.3, les processus enfants dépassaient les 128 Mo par défaut
 - Dependabot ignore les montées majeures de PostgreSQL (la 19 ne démarre pas avec le montage actuel et demande une migration des données) ; le correctif reste proposé pour la 16
